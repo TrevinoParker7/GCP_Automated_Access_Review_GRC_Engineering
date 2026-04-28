@@ -1,4 +1,4 @@
-# 🛡️ GCP Automated Access Review: GRC_Engineering
+# 🛡️ GCP Automated Access Review: GRC Engineering
 
 <img width="2816" height="1536" alt="Gemini_Generated_Image_gra9a5gra9a5gra9" src="https://github.com/user-attachments/assets/5b757abf-c66e-4021-9c77-fb4eeb43999b" />
 
