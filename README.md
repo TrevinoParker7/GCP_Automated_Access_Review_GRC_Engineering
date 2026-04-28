@@ -1,6 +1,6 @@
 # 🛡️ GCP Automated Access Review: GRC Engineering
 
-<img width="2816" height="1536" alt="Gemini_Generated_Image_gra9a5gra9a5gra9" src="https://github.com/user-attachments/assets/5b757abf-c66e-4021-9c77-fb4eeb43999b" />
+<img width="2525" height="1357" alt="Screenshot 2026-04-28 103739" src="https://github.com/user-attachments/assets/16dcb396-9549-411b-9da3-66a261c9d840" />
 
 # Complete Full-Stack Tutorial: GCP Automated Access Review Platform
 
